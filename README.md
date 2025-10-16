@@ -1,4 +1,3 @@
-# RentLock — Smart Rent Agreements on Stacks
 
 RentLock is a pair of Clarity smart contracts that help landlords and tenants form simple, on-chain rental agreements with escrowed security deposits and on-chain rent payments.
 
